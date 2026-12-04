@@ -81,7 +81,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": null,
-      "narrative": "**LA — Tuesday 12/1.** No report submitted as of 7:30am ET 12/3 (#la_eon_reports has the Monday 11/30 report, posted 3:29am ET 12/1, and the Wednesday 12/2 report, posted 5:02am ET 12/3, with nothing in between; channel read and search both checked); will retry next pass."
+      "narrative": "**LA — Tuesday 12/1.** No report submitted as of 9:00am ET 12/4 (#la_eon_reports has the Monday 11/30 report, posted 3:29am ET 12/1, then the Wednesday 12/2 and Thursday 12/3 reports, with nothing posted for Tuesday); will retry next pass."
     },
     {
       "id": "dc",
