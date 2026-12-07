@@ -80,8 +80,8 @@
       "beverage_sales": null,
       "event_sales": null,
       "missing": true,
-      "data_source": null,
-      "narrative": "**LA — Tuesday 12/1.** No report submitted as of 7:15am ET 12/7 (#la_eon_reports has the Monday 11/30 report, posted 3:29am ET 12/1, then the Wednesday 12/2 through Sunday 12/6 reports, with nothing posted for Tuesday); will retry next pass."
+      "data_source": "slack",
+      "narrative": "**LA — Tuesday 12/1.** Closed due to the rain storms — dark day, no service (confirmed by Alex 12/7)."
     },
     {
       "id": "dc",
