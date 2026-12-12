@@ -86,18 +86,18 @@
     {
       "id": "dc",
       "name": "D&C Washington DC",
-      "net_sales": null,
-      "target": null,
-      "comps": null,
-      "guests": null,
-      "check_avg": null,
-      "weather": null,
-      "food_sales": null,
+      "net_sales": 10953.4,
+      "target": 9085.0,
+      "comps": 174.72,
+      "guests": 222,
+      "check_avg": 41.81,
+      "weather": "Chilly",
+      "food_sales": 1135.0,
       "beverage_sales": null,
       "event_sales": null,
-      "missing": true,
+      "missing": false,
       "data_source": "slack",
-      "narrative": "**DC — Friday 12/11.** No report submitted as of 7:10am ET 12/12; will retry next pass."
+      "narrative": "**DC — Friday 12/11 (MOD Josh; entered by Josh; posted 9:13am ET 12/12)** Net $10,953.40 incl. events vs target $9,085.00 (120.6%). Marquee bar $9,092.61; Garden $2,035.51; Total Sales $11,128.12; event sales n/a. Food $1,135.00. Comps $174.72 (1.6%); voids $20.00. 222 guests; guest check average $41.81 and check average $83.85 as entered. Weather: chilly. Garden: started very slow but turned around with a sizeable crowd — every table full with a good number of guests in standing room. Even with the Marquee fully seated and a couple of campers, the team worked through the waitlist quickly. Service ran extremely smoothly, with both bartenders doing a great job ringing in and executing drinks. Reminder to bartenders: select the Garden option when ringing in so items don't print to the Marquee. Business stayed steady and carried past normal last call. D&C notes: Marquee started very slow, with first guests trickling in at 5:45pm and the room not building until around 8:00pm. From there it turned into quite an evening, with the bartop and big tables moving consistently until about 30 minutes before last call. Guests were having a lot of fun with the new winter menu and it's been good getting their takes on the drinks. Ticket times were good and servers did well connecting with guests. A few campers — the team should be more strategic and communicative about when seats are needed back, and reach out earlier. Main feedback on the new menu format is font size and readability given the lighting, so lamps are staying on the bartop for now; still room to tighten up garnish execution. Overall a fun and productive Friday with great vibes. Kitchen: light night with a good amount of shared plates going out; top seller was bread and butter, followed by fried chicken. Kitchen close not checked. Went well: teamwork. Do better: resetting tables, keeping the floor clean, comms with campers. No injury or incident; no-shows not charged; no-show revenue $0. Maintenance: curtains (part has been ordered). Favorite moment: Ben displaying major hospitality on the bar top."
     },
     {
       "id": "mg",
