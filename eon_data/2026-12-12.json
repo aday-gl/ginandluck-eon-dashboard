@@ -118,18 +118,18 @@
     {
       "id": "sea",
       "name": "D&C Seattle",
-      "net_sales": null,
-      "target": null,
-      "comps": null,
-      "guests": null,
-      "check_avg": null,
-      "weather": null,
-      "food_sales": null,
+      "net_sales": 10755.0,
+      "target": 9946.0,
+      "comps": 504.69,
+      "guests": 235,
+      "check_avg": 45.77,
+      "weather": "Drizzly most of the evening, drying out later; chilly (high 30s to low 40s)",
+      "food_sales": 1799.0,
       "beverage_sales": null,
-      "event_sales": null,
-      "missing": true,
+      "event_sales": 0.0,
+      "missing": false,
       "data_source": "slack",
-      "narrative": "**SEA — Saturday 12/12.** No report submitted as of 7:10am ET 12/13; will retry next pass."
+      "narrative": "**SEA — Saturday 12/12 (MOD Curtis/Frank; entered by Frank; posted 3:20pm ET 12/13)** Net $10,755 vs target $9,946 (108.1%; +$809). Food $1,799; no events. Comps $504.69 (4.6% as entered) — lots of members/investors, and a largish service recovery made up the bulk; quite a few SnDs as well. 235 guests; avg spend $45.77. Weather: drizzly most of the evening but dried out as the night went on; chilly, high thirties to low forties; didn't affect service. D&C notes: a busy, busy night to cap off a very good weekend. A couple more staffing pivots — down a server, with Frank in a well again — and the team rolled with the punches very nicely. The night started well with a quick seating of the bar top and stayed nice and steady, with a good number of larger parties thanks to the Santa Crawl in the neighborhood and a lot of investors/members stopping through. Season's Greetings cocktails are still impressing everyone, with the Fireside OF an especially big hit. A bit of a lull between 7 and 8 allowed breaks, then the room filled up and stayed very full and busy through the last few hours of service. Kitchen: crushed service; the staff-meal enchiladas were a hit. Events: none. Maintenance: none. 86'd: Sfumato. No incidents; no-shows charged. Favorite moment: one of Frank's favorite Denver regulars, Will — an early investor — coming in as a welcome surprise; the team rigged together a cocktail he loved in Denver and he was thrilled."
     }
   ]
 }
