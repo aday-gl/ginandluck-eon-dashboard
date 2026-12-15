@@ -86,18 +86,18 @@
     {
       "id": "dc",
       "name": "D&C Washington DC",
-      "net_sales": null,
-      "target": null,
-      "comps": null,
-      "guests": null,
-      "check_avg": null,
-      "weather": null,
-      "food_sales": null,
+      "net_sales": 13161.77,
+      "target": 2803.0,
+      "comps": 3492.36,
+      "guests": 130,
+      "check_avg": 84.08,
+      "weather": "Cold / Rainy",
+      "food_sales": 206.0,
       "beverage_sales": null,
-      "event_sales": null,
-      "missing": true,
+      "event_sales": 11021.0,
+      "missing": false,
       "data_source": "slack",
-      "narrative": "**DC — Monday 12/14.** No report submitted as of 7:10am ET 12/15; will retry next pass. (Sunday's report mentioned prep for a Monday investor event and garden buyout.)"
+      "narrative": "**DC — Monday 12/14 (MOD Marcus / Josh / Jesse / Alex; entered by Josh; posted 11:27am ET 12/15)** Net $13,161.77 incl. events vs target $2,803 (469.6%; +$10,358.77). Event sales $11,021.00; Marquee bar entered as $2,264.17 (identical to Sunday's figure, possibly carried over); Garden: private event; Total Sales entered as $1,232.51. Food $206.00. Comps $3,492.36 (26.5% of net as entered — community member event night); voids $591.00. 130 guests; averages entered as GCA $84.08 and CA $385.77 (net / guests works out to $101.24). Weather: cold / rainy. Garden: a cheeky little event of 13 guests kicked off right at 6:30pm. Not much of a drinking crowd — mostly beer, wine and Moscow mules. Ran with a solo bartender, which worked out great (\"it was a breeze\"). The event ran super smoothly with everyone enjoying themselves; at 9:30pm the team checked in with the POC and the party extended for an extra hour. D&C notes: the Marquee had a really good pop after the community member event wrapped, with a steady flow of guests as the event crowd transitioned in. Business stayed consistent through last call with no major lulls. The team held it down and stayed locked in during the rush, communicating well and keeping service moving smoothly while the room stayed busy. Guests were having a great time and the energy in the room reflected it; the way the team handled the surge without missing a beat was a real highlight. Event: the community member event got off to a strong start, with welcome drinks ready and set before guests arrived and the team prepared and energized. A rain delay caused some bottlenecking early on, but the team worked through it. Energy stayed high throughout; some fun bottles were given away and guests signed up on the spot to become members. Ticket pacing and accurately running drinks to the correct tables were the biggest opportunities — a few mistakes caused a setback and a good number of remakes, recovered by sending out bubbles; the team will tighten ticket flow and confirm table numbers before drinks leave the bar next time. When the room reopened at 8:15pm after the event it wasn't fully reset and service-ready, so a couple of guests chose to head out; flipping the room quickly after an event is a priority going forward. Overall the event went well and guests shared positive feedback, even with a couple of hiccups. Kitchen: no notes; kitchen close not reported. Went well: teamwork, community members signing up. Do better: ticket pacing, accurately running drinks, reading event pre-shift notes to be better prepared, know your classics. No injury or incident; no-shows not charged; no-show/cancellation revenue entered as 2. Favorite moment: having Dave, Nora, Meg and Cory in the building."
     },
     {
       "id": "mg",
@@ -113,7 +113,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**MG — Monday 12/14.** No report submitted as of 7:10am ET 12/15; will retry next pass."
+      "narrative": "**MG — Monday 12/14.** No report submitted as of 12:15pm ET 12/15 (checked at both the 7am and noon passes); will retry next pass."
     },
     {
       "id": "sea",
