@@ -113,7 +113,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**MG — Monday 12/14.** No report submitted as of 12:15pm ET 12/15 (checked at both the 7am and noon passes); will retry next pass."
+      "narrative": "**MG — Monday 12/14.** No report submitted as of 7:10am ET 12/16 (checked at the 7am and noon passes on 12/15 and again at 7am 12/16; the channel goes from the 12/13 report straight to 12/15); will retry next pass."
     },
     {
       "id": "sea",
