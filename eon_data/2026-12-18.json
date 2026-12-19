@@ -86,18 +86,18 @@
     {
       "id": "dc",
       "name": "D&C Washington DC",
-      "net_sales": null,
-      "target": null,
-      "comps": null,
-      "guests": null,
-      "check_avg": null,
-      "weather": null,
-      "food_sales": null,
+      "net_sales": 14756.13,
+      "target": 9487.0,
+      "comps": 1828.3,
+      "guests": 263,
+      "check_avg": 56.97,
+      "weather": "Chilly",
+      "food_sales": 836.0,
       "beverage_sales": null,
-      "event_sales": null,
-      "missing": true,
+      "event_sales": 7152.82,
+      "missing": false,
       "data_source": "slack",
-      "narrative": "**DC — Friday 12/18.** No report submitted as of 7:10am ET 12/19 (latest post in the channel is the 12/17 report); will retry next pass."
+      "narrative": "**DC — Friday 12/18 (MOD Jesse / Josh; entered by Josh; posted 8:26am ET 12/19)** Net $14,756.13 incl. events vs target $9,487 (155.5%; +$5,269.13). Event sales $7,152.82. Marquee bar sales $7,746.51; Garden $8,837.92; Total Sales $16,584.43 (Total Sales less comps equals the net figure). Food $836.00. Comps $1,828.30 (12.4% of net); voids $93.00 — \"Event void, wrong items and DNL\". 263 guests (no walk-in vs reservation split given); guest average entered as GCA $56.97 / CA $118.58 (net incl. events / guests works out to $56.11). Weather: chilly. Garden notes: following the Garden buyout, service remained steady with a healthy amount of foot traffic — enough to run a 25/30 minute waitlist. Service went smoothly for the most part and good pacing allowed the team to rotate guests in and out of the Marquee. Season's Greetings offerings continue to be well received, with Ponche, Eggnog and Polar Espresso the big hits. Around 11:20pm things slowed dramatically, so a host was cut and last call was called about 10 minutes later; the garden was fully closed by midnight. Overall, a good and busy shift. D&C notes: fun Friday at the 124 that started on the slower side before it popped around 7:15pm. From there a nice balance of reservations and walk-ins kept the room live. Pacing and communication from the host team were strong and the room was filled and flipped consistently. One small hiccup getting a couple of tables back from campers — the team will keep being proactive and clear about timing when seats are needed back. Floor service was solid but has room to grow: the team needs to stay aware, attentive and visible so they are available when guests need them. The bar stayed busy all evening, helped by late-night foot traffic spilling over from the new opening downstairs. Last call came naturally at the normal time and all guests were out by 2:00am. Overall, a strong Friday with good energy and a few clear areas to sharpen. Kitchen notes: the night was light, with a fair amount of shared plates going out. A couple of service recovery moments: the popcorn wasn't ready until 5:45pm and the franks for the event came out late. With one chef down, there weren't the additional hands needed to execute prep, so the team adjusted on the fly. Shout out to Chaz for stepping in and assisting in the kitchen, which made a big difference. Kitchen close check: n/a. Event notes: the party was very punctual, kicking things off with a strong pop right out of the gate. The group kept a great vibe going all the way to last call and decided not to extend — a wonderful group, friendly and easygoing throughout. The event wrapped right at 8:00pm, with a few guests sticking around for a little while after. Overall, easy breezy. What went well: pacing, ticket times, adapting. Do better: pre-bussing, garnishes, no such thing as downtime (ABK), kitchen. No injury or incident. No-shows not charged; $0 no-show/cancellation revenue. Maintenance / urgent needs: \"same\" (as prior reports). Favorite moment: seeing Chaz in the kitchen crushing it!"
     },
     {
       "id": "mg",
