@@ -81,7 +81,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**LA — Thursday 12/24.** No report submitted as of 7:10am ET 12/25; will retry next pass."
+      "narrative": "**LA — Thursday 12/24.** No report submitted as of 12:10pm ET 12/25 (checked on both the 7am and noon passes); will retry next pass."
     },
     {
       "id": "dc",
