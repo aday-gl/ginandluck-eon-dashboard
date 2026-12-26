@@ -70,18 +70,18 @@
     {
       "id": "la",
       "name": "D&C Los Angeles",
-      "net_sales": null,
-      "target": null,
-      "comps": null,
-      "guests": null,
-      "check_avg": null,
+      "net_sales": 4329.0,
+      "target": 7961.0,
+      "comps": 159.0,
+      "guests": 104,
+      "check_avg": 86.59,
       "weather": null,
-      "food_sales": null,
+      "food_sales": 856.0,
       "beverage_sales": null,
-      "event_sales": null,
-      "missing": true,
+      "event_sales": 0.0,
+      "missing": false,
       "data_source": "slack",
-      "narrative": "**LA — Thursday 12/24.** No report submitted as of 12:10pm ET 12/25 (checked on both the 7am and noon passes); will retry next pass."
+      "narrative": "**LA — Thursday 12/24, Christmas Eve (MOD Joe; Chef Josh; entered by Joe; posted 1:47pm ET 12/25 — date field mis-typed as 2024-12-24, matched by post time and day of week)** Net $4,329 vs target $7,961 (54.4%; -$3,632). Standing Room $4,329 (equals the net; no Marquee sales entered). Food $856 (Standing Room food $856); event sales $0. Comps $159 (3.7%) — Gigi/Lauren/Matt, Saleh, Efren, Enoch's roommate. 104 guests; check avg $86.59 as entered (net / guests works out to $41.63, so the average entered looks off). Weather: entered as 'No'. D&C notes: another Christmas Eve in the books! Opened up Standing Room with a humble 40 covers. Most reservations for the night were between 6-9pm, which was also when most walk-ins arrived. The room filled up by 7pm and stayed relatively full most of the night, but died out hard around 11pm, with just a few tables left at midnight. Definitely a bit slower than past Christmas Eves, but the vibes were great and everyone was super happy to be there. A great night to make everyone feel extra special, and the team did just that. Kitchen: Josh crushed it per usual. No incidents; no-shows were charged. Favorite moment: the joy on everyone's face."
     },
     {
       "id": "dc",
