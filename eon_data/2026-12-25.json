@@ -17,7 +17,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**CCATL — Friday 12/25 (Christmas Day).** No report in Slack as of 12:15pm ET 12/26. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
+      "narrative": "**CCATL — Friday 12/25 (Christmas Day).** No report in Slack as of 10:00am ET 12/27. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
     },
     {
       "id": "ccnsh",
@@ -33,7 +33,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**CCNSH — Friday 12/25 (Christmas Day).** No report in Slack as of 12:15pm ET 12/26. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
+      "narrative": "**CCNSH — Friday 12/25 (Christmas Day).** No report in Slack as of 10:00am ET 12/27. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
     },
     {
       "id": "dvr",
@@ -65,7 +65,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**EV — Friday 12/25 (Christmas Day).** No report in Slack as of 12:15pm ET 12/26. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
+      "narrative": "**EV — Friday 12/25 (Christmas Day).** No report in Slack as of 10:00am ET 12/27. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
     },
     {
       "id": "la",
@@ -81,7 +81,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**LA — Friday 12/25 (Christmas Day).** No report in Slack as of 12:15pm ET 12/26. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
+      "narrative": "**LA — Friday 12/25 (Christmas Day).** No report in Slack as of 10:00am ET 12/27. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
     },
     {
       "id": "dc",
@@ -97,7 +97,7 @@
       "event_sales": null,
       "missing": true,
       "data_source": "slack",
-      "narrative": "**DC — Friday 12/25 (Christmas Day).** No report in Slack as of 12:15pm ET 12/26. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
+      "narrative": "**DC — Friday 12/25 (Christmas Day).** No report in Slack as of 10:00am ET 12/27. Likely closed for Christmas Day, but no explicit closure note was found in Slack, so this is left as outstanding rather than confirmed dark; will retry next pass."
     },
     {
       "id": "mg",
