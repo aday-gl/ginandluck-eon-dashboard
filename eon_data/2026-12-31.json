@@ -70,18 +70,18 @@
     {
       "id": "la",
       "name": "D&C Los Angeles",
-      "net_sales": null,
-      "target": null,
-      "comps": null,
-      "guests": null,
-      "check_avg": null,
-      "weather": null,
-      "food_sales": null,
+      "net_sales": 6126.0,
+      "target": 5818.0,
+      "comps": 236.0,
+      "guests": 138,
+      "check_avg": 103.84,
+      "weather": "A very rainy night",
+      "food_sales": 1332.0,
       "beverage_sales": null,
       "event_sales": null,
-      "missing": true,
+      "missing": false,
       "data_source": "slack",
-      "narrative": "**LA — Thursday 12/31 (New Year's Eve).** No report submitted to Slack as of 7:15am ET 1/1 (the latest report in the channel is 12/30); will retry next pass."
+      "narrative": "**LA — Thursday 12/31, New Year's Eve (MOD & chef: Gigi + Joe + Josh + Angel; entered by Joe; posted 8:09am ET 1/1)** Net $6,126 vs target $5,818 (105.3%; +$308). Standing Room $0. Food $1,332; no event figure entered. Comps $236 (3.9%) — Natalie, Bird, Angel, DNL, gifts, investors. 138 guests; check avg entered on the form as $103.84 (net / guests works out to $44.39, so the entered figure does not match the guest count). Weather: a very rainy night. D&C notes: another successful New Year's Eve in the books — the official 20th anniversary of Death & Co. The entire team showed up looking fabulous and dressed to impress. A decent amount of walk-ins came right at 6pm and the room was completely full until it had to be flipped for 9pm. The team got creative and offered a couple of tables the chance to stay past their quoted time, most of which stayed the entire night. The room was filled with good vibes and everyone was very excited to be there. A handful of familiar faces joined to ring in the New Year. It rained almost the entire evening but that didn't stop the team from crushing it. Kitchen: made it look easy. Incident or injury during the shift: Yes (no details given on the form). No-shows were charged. Favorite moment: spending New Year's with the team."
     },
     {
       "id": "dc",
